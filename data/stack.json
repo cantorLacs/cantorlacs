@@ -1,0 +1,258 @@
+{
+  "root": "luis.stack()",
+  "branches": [
+    {
+      "name": "Languages",
+      "color": "#58a6ff",
+      "groups": [
+        {
+          "name": "Mobile apps",
+          "items": [
+            "Kotlin",
+            "Java",
+            "Swift"
+          ]
+        },
+        {
+          "name": "Back end & scripts",
+          "items": [
+            "Python",
+            "C#",
+            "PHP",
+            "SQL"
+          ]
+        },
+        {
+          "name": "Web",
+          "items": [
+            "JavaScript",
+            "TypeScript",
+            "HTML/CSS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frameworks",
+      "color": "#bc8cff",
+      "groups": [
+        {
+          "name": "Web back end",
+          "items": [
+            "Django",
+            "Token-auth REST APIs",
+            "ASP.NET Core"
+          ]
+        },
+        {
+          "name": "Data access (ORM)",
+          "items": [
+            "Django ORM",
+            "Entity Framework Core"
+          ]
+        },
+        {
+          "name": "Web front end",
+          "items": [
+            "Svelte",
+            "htmx",
+            "Django templates"
+          ]
+        },
+        {
+          "name": "Mobile",
+          "items": [
+            "Android SDK",
+            "Kotlin Coroutines",
+            "UIKit (iOS)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Databases",
+      "color": "#3fb950",
+      "groups": [
+        {
+          "name": "Relational (SQL)",
+          "items": [
+            "PostgreSQL",
+            "SQL Server",
+            "MySQL",
+            "SQLite"
+          ]
+        },
+        {
+          "name": "NoSQL (live sync)",
+          "items": [
+            "Firebase Realtime Database"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Caching",
+      "color": "#f0883e",
+      "groups": [
+        {
+          "name": "Shared server cache",
+          "items": [
+            "Redis"
+          ]
+        },
+        {
+          "name": "In-memory",
+          "items": [
+            "LRU cache",
+            "Django local-memory cache"
+          ]
+        },
+        {
+          "name": "Static assets",
+          "items": [
+            "Compressed static files"
+          ]
+        },
+        {
+          "name": "On-device (mobile)",
+          "items": [
+            "SharedPreferences"
+          ]
+        },
+        {
+          "name": "Fast lookups",
+          "items": [
+            "Bloom filter"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI & Graphics",
+      "color": "#f778ba",
+      "groups": [
+        {
+          "name": "LLM APIs",
+          "items": [
+            "OpenAI",
+            "Google Gemini"
+          ]
+        },
+        {
+          "name": "AI image pipeline",
+          "items": [
+            "GPT Image",
+            "ComfyUI",
+            "ESRGAN upscaling"
+          ]
+        },
+        {
+          "name": "Data & vision",
+          "items": [
+            "NumPy",
+            "OpenCV",
+            "ffmpeg",
+            "Pillow"
+          ]
+        },
+        {
+          "name": "3D",
+          "items": [
+            "Blender (Python)",
+            "Three.js"
+          ]
+        },
+        {
+          "name": "Design",
+          "items": [
+            "Unity",
+            "Photoshop",
+            "Illustrator"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "color": "#39c5cf",
+      "groups": [
+        {
+          "name": "E-commerce",
+          "items": [
+            "Shopify Admin API",
+            "GraphQL",
+            "Webhooks (HMAC)",
+            "Pinterest catalog"
+          ]
+        },
+        {
+          "name": "Workspace APIs",
+          "items": [
+            "Google Sheets",
+            "Google Calendar",
+            "Slack"
+          ]
+        },
+        {
+          "name": "Sign-in (SSO)",
+          "items": [
+            "Microsoft Entra ID"
+          ]
+        },
+        {
+          "name": "Email",
+          "items": [
+            "Mailgun",
+            "Microsoft Graph mail"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps & Cloud",
+      "color": "#ff7b72",
+      "groups": [
+        {
+          "name": "Containers",
+          "items": [
+            "Docker",
+            "Docker Compose",
+            "Nginx"
+          ]
+        },
+        {
+          "name": "Cloud hosting",
+          "items": [
+            "Render",
+            "Railway",
+            "GitHub Pages",
+            "Firebase"
+          ]
+        },
+        {
+          "name": "Background jobs",
+          "items": [
+            "Celery",
+            "Celery Beat",
+            "systemd timers"
+          ]
+        },
+        {
+          "name": "File storage",
+          "items": [
+            "S3-compatible storage"
+          ]
+        },
+        {
+          "name": "Testing",
+          "items": [
+            "JUnit",
+            "Espresso",
+            "XCTest",
+            "Django tests"
+          ]
+        }
+      ]
+    }
+  ]
+}

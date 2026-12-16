@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060px" height="1061px" font-family="ConsolasFallback, Consolas, Menlo, 'DejaVu Sans Mono', 'Courier New', monospace" role="img" aria-label="Tech stack tree">
+<style>.b{fill:none;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:grow .7s ease-out forwards}@keyframes grow{to{stroke-dashoffset:0}}.n{opacity:0;animation:pop .45s ease-out forwards}@keyframes pop{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion: reduce){.b{animation:none;stroke-dashoffset:0}.n{animation:none;opacity:1}}</style>
+<rect x="0.5" y="0.5" width="1059px" height="1060px" fill="#ffffff" stroke="#d0d7de" rx="15"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,71.0 192.0,71.0" stroke="#58a6ff" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:0.30s"/>
+<path class="b" d="M297.0,71.0 C342.0,71.0 342.0,40.0 387.0,40.0" stroke="#58a6ff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.00s"/>
+<path class="b" d="M499.1,40.0 C547.5,40.0 547.5,40.0 596.0,40.0" stroke="#58a6ff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.70s"/>
+<path class="b" d="M297.0,71.0 C342.0,71.0 342.0,71.0 387.0,71.0" stroke="#58a6ff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.10s"/>
+<path class="b" d="M555.8,71.0 C575.9,71.0 575.9,71.0 596.0,71.0" stroke="#58a6ff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.80s"/>
+<path class="b" d="M297.0,71.0 C342.0,71.0 342.0,102.0 387.0,102.0" stroke="#58a6ff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.20s"/>
+<path class="b" d="M434.3,102.0 C515.1,102.0 515.1,102.0 596.0,102.0" stroke="#58a6ff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.90s"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,195.5 192.0,195.5" stroke="#bc8cff" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:0.42s"/>
+<path class="b" d="M306.0,195.5 C346.5,195.5 346.5,149.0 387.0,149.0" stroke="#bc8cff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.12s"/>
+<path class="b" d="M507.2,149.0 C551.6,149.0 551.6,149.0 596.0,149.0" stroke="#bc8cff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.82s"/>
+<path class="b" d="M306.0,195.5 C346.5,195.5 346.5,180.0 387.0,180.0" stroke="#bc8cff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.22s"/>
+<path class="b" d="M547.7,180.0 C571.9,180.0 571.9,180.0 596.0,180.0" stroke="#bc8cff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.92s"/>
+<path class="b" d="M306.0,195.5 C346.5,195.5 346.5,211.0 387.0,211.0" stroke="#bc8cff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.32s"/>
+<path class="b" d="M515.3,211.0 C555.6,211.0 555.6,211.0 596.0,211.0" stroke="#bc8cff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.02s"/>
+<path class="b" d="M306.0,195.5 C346.5,195.5 346.5,242.0 387.0,242.0" stroke="#bc8cff" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.42s"/>
+<path class="b" d="M458.6,242.0 C527.3,242.0 527.3,242.0 596.0,242.0" stroke="#bc8cff" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.12s"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,304.5 192.0,304.5" stroke="#3fb950" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:0.54s"/>
+<path class="b" d="M297.0,304.5 C342.0,304.5 342.0,289.0 387.0,289.0" stroke="#3fb950" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.24s"/>
+<path class="b" d="M539.6,289.0 C567.8,289.0 567.8,289.0 596.0,289.0" stroke="#3fb950" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.94s"/>
+<path class="b" d="M297.0,304.5 C342.0,304.5 342.0,320.0 387.0,320.0" stroke="#3fb950" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.34s"/>
+<path class="b" d="M547.7,320.0 C571.9,320.0 571.9,320.0 596.0,320.0" stroke="#3fb950" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.04s"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,429.0 192.0,429.0" stroke="#f0883e" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:0.66s"/>
+<path class="b" d="M279.0,429.0 C333.0,429.0 333.0,367.0 387.0,367.0" stroke="#f0883e" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.36s"/>
+<path class="b" d="M563.9,367.0 C580.0,367.0 580.0,367.0 596.0,367.0" stroke="#f0883e" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.06s"/>
+<path class="b" d="M279.0,429.0 C333.0,429.0 333.0,398.0 387.0,398.0" stroke="#f0883e" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.46s"/>
+<path class="b" d="M482.9,398.0 C539.5,398.0 539.5,398.0 596.0,398.0" stroke="#f0883e" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.16s"/>
+<path class="b" d="M279.0,429.0 C333.0,429.0 333.0,429.0 387.0,429.0" stroke="#f0883e" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.56s"/>
+<path class="b" d="M515.3,429.0 C555.6,429.0 555.6,429.0 596.0,429.0" stroke="#f0883e" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.26s"/>
+<path class="b" d="M279.0,429.0 C333.0,429.0 333.0,460.0 387.0,460.0" stroke="#f0883e" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.66s"/>
+<path class="b" d="M555.8,460.0 C575.9,460.0 575.9,460.0 596.0,460.0" stroke="#f0883e" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.36s"/>
+<path class="b" d="M279.0,429.0 C333.0,429.0 333.0,491.0 387.0,491.0" stroke="#f0883e" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.76s"/>
+<path class="b" d="M507.2,491.0 C551.6,491.0 551.6,491.0 596.0,491.0" stroke="#f0883e" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.46s"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,600.0 192.0,600.0" stroke="#f778ba" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:0.78s"/>
+<path class="b" d="M333.0,600.0 C360.0,600.0 360.0,538.0 387.0,538.0" stroke="#f778ba" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.48s"/>
+<path class="b" d="M474.8,538.0 C535.4,538.0 535.4,538.0 596.0,538.0" stroke="#f778ba" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.18s"/>
+<path class="b" d="M333.0,600.0 C360.0,600.0 360.0,569.0 387.0,569.0" stroke="#f778ba" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.58s"/>
+<path class="b" d="M547.7,569.0 C571.9,569.0 571.9,569.0 596.0,569.0" stroke="#f778ba" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.28s"/>
+<path class="b" d="M333.0,600.0 C360.0,600.0 360.0,600.0 387.0,600.0" stroke="#f778ba" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.68s"/>
+<path class="b" d="M515.3,600.0 C555.6,600.0 555.6,600.0 596.0,600.0" stroke="#f778ba" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.38s"/>
+<path class="b" d="M333.0,600.0 C360.0,600.0 360.0,631.0 387.0,631.0" stroke="#f778ba" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.78s"/>
+<path class="b" d="M426.2,631.0 C511.1,631.0 511.1,631.0 596.0,631.0" stroke="#f778ba" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.48s"/>
+<path class="b" d="M333.0,600.0 C360.0,600.0 360.0,662.0 387.0,662.0" stroke="#f778ba" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.88s"/>
+<path class="b" d="M458.6,662.0 C527.3,662.0 527.3,662.0 596.0,662.0" stroke="#f778ba" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.58s"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,778.8 192.0,778.8" stroke="#39c5cf" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:0.90s"/>
+<path class="b" d="M324.0,778.8 C355.5,778.8 355.5,724.5 387.0,724.5" stroke="#39c5cf" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.60s"/>
+<path class="b" d="M491.0,724.5 C543.5,724.5 543.5,709.0 596.0,709.0" stroke="#39c5cf" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.30s"/>
+<path class="b" d="M491.0,724.5 C543.5,724.5 543.5,740.0 596.0,740.0" stroke="#39c5cf" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.30s"/>
+<path class="b" d="M324.0,778.8 C355.5,778.8 355.5,771.0 387.0,771.0" stroke="#39c5cf" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.70s"/>
+<path class="b" d="M523.4,771.0 C559.7,771.0 559.7,771.0 596.0,771.0" stroke="#39c5cf" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.40s"/>
+<path class="b" d="M324.0,778.8 C355.5,778.8 355.5,802.0 387.0,802.0" stroke="#39c5cf" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.80s"/>
+<path class="b" d="M515.3,802.0 C555.6,802.0 555.6,802.0 596.0,802.0" stroke="#39c5cf" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.50s"/>
+<path class="b" d="M324.0,778.8 C355.5,778.8 355.5,833.0 387.0,833.0" stroke="#39c5cf" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.90s"/>
+<path class="b" d="M450.5,833.0 C523.2,833.0 523.2,833.0 596.0,833.0" stroke="#39c5cf" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.60s"/>
+<path class="b" d="M162.0,506.5 C177.0,506.5 177.0,942.0 192.0,942.0" stroke="#ff7b72" stroke-width="2.6" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.02s"/>
+<path class="b" d="M342.0,942.0 C364.5,942.0 364.5,880.0 387.0,880.0" stroke="#ff7b72" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.72s"/>
+<path class="b" d="M491.0,880.0 C543.5,880.0 543.5,880.0 596.0,880.0" stroke="#ff7b72" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.42s"/>
+<path class="b" d="M342.0,942.0 C364.5,942.0 364.5,911.0 387.0,911.0" stroke="#ff7b72" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.82s"/>
+<path class="b" d="M515.3,911.0 C555.6,911.0 555.6,911.0 596.0,911.0" stroke="#ff7b72" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.52s"/>
+<path class="b" d="M342.0,942.0 C364.5,942.0 364.5,942.0 387.0,942.0" stroke="#ff7b72" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:1.92s"/>
+<path class="b" d="M531.5,942.0 C563.8,942.0 563.8,942.0 596.0,942.0" stroke="#ff7b72" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.62s"/>
+<path class="b" d="M342.0,942.0 C364.5,942.0 364.5,973.0 387.0,973.0" stroke="#ff7b72" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.02s"/>
+<path class="b" d="M507.2,973.0 C551.6,973.0 551.6,973.0 596.0,973.0" stroke="#ff7b72" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.72s"/>
+<path class="b" d="M342.0,942.0 C364.5,942.0 364.5,1004.0 387.0,1004.0" stroke="#ff7b72" stroke-width="1.8" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.12s"/>
+<path class="b" d="M466.7,1004.0 C531.4,1004.0 531.4,1004.0 596.0,1004.0" stroke="#ff7b72" stroke-width="1.2" stroke-opacity="0.85" pathLength="1" style="--len:1;animation-delay:2.82s"/>
+<g class="n" style="animation-delay:0s"><rect x="30" y="491.5" width="132.0" height="30" rx="8" fill="none" stroke="#116329" stroke-width="1.5"/><text x="42" y="511.5" font-size="15px" fill="#116329">luis.stack()</text></g>
+<g class="n" style="animation-delay:0.85s"><circle cx="196" cy="71.0" r="4" fill="#58a6ff"/><text x="206" y="76.0" font-size="15px" font-weight="bold" fill="#58a6ff">Languages</text></g>
+<g class="n" style="animation-delay:1.55s"><circle cx="391" cy="40.0" r="3" fill="#58a6ff"/><text x="400" y="44.5" font-size="13.5px" fill="#24292f">Mobile apps</text></g>
+<g class="n" style="animation-delay:2.15s"><rect x="600.0" y="28.0" width="67.0" height="24" rx="12" fill="#58a6ff"/><text x="611.0" y="44.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Kotlin</text></g>
+<g class="n" style="animation-delay:2.23s"><rect x="675.0" y="28.0" width="52.0" height="24" rx="12" fill="#58a6ff"/><text x="686.0" y="44.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Java</text></g>
+<g class="n" style="animation-delay:2.31s"><rect x="735.0" y="28.0" width="59.5" height="24" rx="12" fill="#58a6ff"/><text x="746.0" y="44.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Swift</text></g>
+<g class="n" style="animation-delay:1.65s"><circle cx="391" cy="71.0" r="3" fill="#58a6ff"/><text x="400" y="75.5" font-size="13.5px" fill="#24292f">Back end &amp; scripts</text></g>
+<g class="n" style="animation-delay:2.25s"><rect x="600.0" y="59.0" width="67.0" height="24" rx="12" fill="#58a6ff"/><text x="611.0" y="75.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Python</text></g>
+<g class="n" style="animation-delay:2.33s"><rect x="675.0" y="59.0" width="37.0" height="24" rx="12" fill="#58a6ff"/><text x="686.0" y="75.5" font-size="12.5px" fill="#ffffff" font-weight="bold">C#</text></g>
+<g class="n" style="animation-delay:2.41s"><rect x="720.0" y="59.0" width="44.5" height="24" rx="12" fill="#58a6ff"/><text x="731.0" y="75.5" font-size="12.5px" fill="#ffffff" font-weight="bold">PHP</text></g>
+<g class="n" style="animation-delay:2.49s"><rect x="772.5" y="59.0" width="44.5" height="24" rx="12" fill="#58a6ff"/><text x="783.5" y="75.5" font-size="12.5px" fill="#ffffff" font-weight="bold">SQL</text></g>
+<g class="n" style="animation-delay:1.75s"><circle cx="391" cy="102.0" r="3" fill="#58a6ff"/><text x="400" y="106.5" font-size="13.5px" fill="#24292f">Web</text></g>
+<g class="n" style="animation-delay:2.35s"><rect x="600.0" y="90.0" width="97.0" height="24" rx="12" fill="#58a6ff"/><text x="611.0" y="106.5" font-size="12.5px" fill="#ffffff" font-weight="bold">JavaScript</text></g>
+<g class="n" style="animation-delay:2.43s"><rect x="705.0" y="90.0" width="97.0" height="24" rx="12" fill="#58a6ff"/><text x="716.0" y="106.5" font-size="12.5px" fill="#ffffff" font-weight="bold">TypeScript</text></g>
+<g class="n" style="animation-delay:2.51s"><rect x="810.0" y="90.0" width="82.0" height="24" rx="12" fill="#58a6ff"/><text x="821.0" y="106.5" font-size="12.5px" fill="#ffffff" font-weight="bold">HTML/CSS</text></g>
+<g class="n" style="animation-delay:0.97s"><circle cx="196" cy="195.5" r="4" fill="#bc8cff"/><text x="206" y="200.5" font-size="15px" font-weight="bold" fill="#bc8cff">Frameworks</text></g>
+<g class="n" style="animation-delay:1.67s"><circle cx="391" cy="149.0" r="3" fill="#bc8cff"/><text x="400" y="153.5" font-size="13.5px" fill="#24292f">Web back end</text></g>
+<g class="n" style="animation-delay:2.27s"><rect x="600.0" y="137.0" width="67.0" height="24" rx="12" fill="#bc8cff"/><text x="611.0" y="153.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Django</text></g>
+<g class="n" style="animation-delay:2.35s"><rect x="675.0" y="137.0" width="172.0" height="24" rx="12" fill="#bc8cff"/><text x="686.0" y="153.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Token-auth REST APIs</text></g>
+<g class="n" style="animation-delay:2.43s"><rect x="855.0" y="137.0" width="112.0" height="24" rx="12" fill="#bc8cff"/><text x="866.0" y="153.5" font-size="12.5px" fill="#ffffff" font-weight="bold">ASP.NET Core</text></g>
+<g class="n" style="animation-delay:1.77s"><circle cx="391" cy="180.0" r="3" fill="#bc8cff"/><text x="400" y="184.5" font-size="13.5px" fill="#24292f">Data access (ORM)</text></g>
+<g class="n" style="animation-delay:2.37s"><rect x="600.0" y="168.0" width="97.0" height="24" rx="12" fill="#bc8cff"/><text x="611.0" y="184.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Django ORM</text></g>
+<g class="n" style="animation-delay:2.45s"><rect x="705.0" y="168.0" width="179.5" height="24" rx="12" fill="#bc8cff"/><text x="716.0" y="184.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Entity Framework Core</text></g>
+<g class="n" style="animation-delay:1.87s"><circle cx="391" cy="211.0" r="3" fill="#bc8cff"/><text x="400" y="215.5" font-size="13.5px" fill="#24292f">Web front end</text></g>
+<g class="n" style="animation-delay:2.47s"><rect x="600.0" y="199.0" width="67.0" height="24" rx="12" fill="#bc8cff"/><text x="611.0" y="215.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Svelte</text></g>
+<g class="n" style="animation-delay:2.55s"><rect x="675.0" y="199.0" width="52.0" height="24" rx="12" fill="#bc8cff"/><text x="686.0" y="215.5" font-size="12.5px" fill="#ffffff" font-weight="bold">htmx</text></g>
+<g class="n" style="animation-delay:2.63s"><rect x="735.0" y="199.0" width="142.0" height="24" rx="12" fill="#bc8cff"/><text x="746.0" y="215.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Django templates</text></g>
+<g class="n" style="animation-delay:1.97s"><circle cx="391" cy="242.0" r="3" fill="#bc8cff"/><text x="400" y="246.5" font-size="13.5px" fill="#24292f">Mobile</text></g>
+<g class="n" style="animation-delay:2.57s"><rect x="600.0" y="230.0" width="104.5" height="24" rx="12" fill="#bc8cff"/><text x="611.0" y="246.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Android SDK</text></g>
+<g class="n" style="animation-delay:2.65s"><rect x="712.5" y="230.0" width="149.5" height="24" rx="12" fill="#bc8cff"/><text x="723.5" y="246.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Kotlin Coroutines</text></g>
+<g class="n" style="animation-delay:2.73s"><rect x="870.0" y="230.0" width="104.5" height="24" rx="12" fill="#bc8cff"/><text x="881.0" y="246.5" font-size="12.5px" fill="#ffffff" font-weight="bold">UIKit (iOS)</text></g>
+<g class="n" style="animation-delay:1.09s"><circle cx="196" cy="304.5" r="4" fill="#3fb950"/><text x="206" y="309.5" font-size="15px" font-weight="bold" fill="#3fb950">Databases</text></g>
+<g class="n" style="animation-delay:1.79s"><circle cx="391" cy="289.0" r="3" fill="#3fb950"/><text x="400" y="293.5" font-size="13.5px" fill="#24292f">Relational (SQL)</text></g>
+<g class="n" style="animation-delay:2.39s"><rect x="600.0" y="277.0" width="97.0" height="24" rx="12" fill="#3fb950"/><text x="611.0" y="293.5" font-size="12.5px" fill="#ffffff" font-weight="bold">PostgreSQL</text></g>
+<g class="n" style="animation-delay:2.47s"><rect x="705.0" y="277.0" width="97.0" height="24" rx="12" fill="#3fb950"/><text x="716.0" y="293.5" font-size="12.5px" fill="#ffffff" font-weight="bold">SQL Server</text></g>
+<g class="n" style="animation-delay:2.55s"><rect x="810.0" y="277.0" width="59.5" height="24" rx="12" fill="#3fb950"/><text x="821.0" y="293.5" font-size="12.5px" fill="#ffffff" font-weight="bold">MySQL</text></g>
+<g class="n" style="animation-delay:2.63s"><rect x="877.5" y="277.0" width="67.0" height="24" rx="12" fill="#3fb950"/><text x="888.5" y="293.5" font-size="12.5px" fill="#ffffff" font-weight="bold">SQLite</text></g>
+<g class="n" style="animation-delay:1.89s"><circle cx="391" cy="320.0" r="3" fill="#3fb950"/><text x="400" y="324.5" font-size="13.5px" fill="#24292f">NoSQL (live sync)</text></g>
+<g class="n" style="animation-delay:2.49s"><rect x="600.0" y="308.0" width="217.0" height="24" rx="12" fill="#3fb950"/><text x="611.0" y="324.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Firebase Realtime Database</text></g>
+<g class="n" style="animation-delay:1.21s"><circle cx="196" cy="429.0" r="4" fill="#f0883e"/><text x="206" y="434.0" font-size="15px" font-weight="bold" fill="#f0883e">Caching</text></g>
+<g class="n" style="animation-delay:1.91s"><circle cx="391" cy="367.0" r="3" fill="#f0883e"/><text x="400" y="371.5" font-size="13.5px" fill="#24292f">Shared server cache</text></g>
+<g class="n" style="animation-delay:2.51s"><rect x="600.0" y="355.0" width="59.5" height="24" rx="12" fill="#f0883e"/><text x="611.0" y="371.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Redis</text></g>
+<g class="n" style="animation-delay:2.01s"><circle cx="391" cy="398.0" r="3" fill="#f0883e"/><text x="400" y="402.5" font-size="13.5px" fill="#24292f">In-memory</text></g>
+<g class="n" style="animation-delay:2.61s"><rect x="600.0" y="386.0" width="89.5" height="24" rx="12" fill="#f0883e"/><text x="611.0" y="402.5" font-size="12.5px" fill="#ffffff" font-weight="bold">LRU cache</text></g>
+<g class="n" style="animation-delay:2.69s"><rect x="697.5" y="386.0" width="209.5" height="24" rx="12" fill="#f0883e"/><text x="708.5" y="402.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Django local-memory cache</text></g>
+<g class="n" style="animation-delay:2.11s"><circle cx="391" cy="429.0" r="3" fill="#f0883e"/><text x="400" y="433.5" font-size="13.5px" fill="#24292f">Static assets</text></g>
+<g class="n" style="animation-delay:2.71s"><rect x="600.0" y="417.0" width="194.5" height="24" rx="12" fill="#f0883e"/><text x="611.0" y="433.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Compressed static files</text></g>
+<g class="n" style="animation-delay:2.21s"><circle cx="391" cy="460.0" r="3" fill="#f0883e"/><text x="400" y="464.5" font-size="13.5px" fill="#24292f">On-device (mobile)</text></g>
+<g class="n" style="animation-delay:2.81s"><rect x="600.0" y="448.0" width="149.5" height="24" rx="12" fill="#f0883e"/><text x="611.0" y="464.5" font-size="12.5px" fill="#ffffff" font-weight="bold">SharedPreferences</text></g>
+<g class="n" style="animation-delay:2.31s"><circle cx="391" cy="491.0" r="3" fill="#f0883e"/><text x="400" y="495.5" font-size="13.5px" fill="#24292f">Fast lookups</text></g>
+<g class="n" style="animation-delay:2.91s"><rect x="600.0" y="479.0" width="112.0" height="24" rx="12" fill="#f0883e"/><text x="611.0" y="495.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Bloom filter</text></g>
+<g class="n" style="animation-delay:1.33s"><circle cx="196" cy="600.0" r="4" fill="#f778ba"/><text x="206" y="605.0" font-size="15px" font-weight="bold" fill="#f778ba">AI &amp; Graphics</text></g>
+<g class="n" style="animation-delay:2.03s"><circle cx="391" cy="538.0" r="3" fill="#f778ba"/><text x="400" y="542.5" font-size="13.5px" fill="#24292f">LLM APIs</text></g>
+<g class="n" style="animation-delay:2.63s"><rect x="600.0" y="526.0" width="67.0" height="24" rx="12" fill="#f778ba"/><text x="611.0" y="542.5" font-size="12.5px" fill="#ffffff" font-weight="bold">OpenAI</text></g>
+<g class="n" style="animation-delay:2.71s"><rect x="675.0" y="526.0" width="119.5" height="24" rx="12" fill="#f778ba"/><text x="686.0" y="542.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Google Gemini</text></g>
+<g class="n" style="animation-delay:2.13s"><circle cx="391" cy="569.0" r="3" fill="#f778ba"/><text x="400" y="573.5" font-size="13.5px" fill="#24292f">AI image pipeline</text></g>
+<g class="n" style="animation-delay:2.73s"><rect x="600.0" y="557.0" width="89.5" height="24" rx="12" fill="#f778ba"/><text x="611.0" y="573.5" font-size="12.5px" fill="#ffffff" font-weight="bold">GPT Image</text></g>
+<g class="n" style="animation-delay:2.81s"><rect x="697.5" y="557.0" width="74.5" height="24" rx="12" fill="#f778ba"/><text x="708.5" y="573.5" font-size="12.5px" fill="#ffffff" font-weight="bold">ComfyUI</text></g>
+<g class="n" style="animation-delay:2.89s"><rect x="780.0" y="557.0" width="142.0" height="24" rx="12" fill="#f778ba"/><text x="791.0" y="573.5" font-size="12.5px" fill="#ffffff" font-weight="bold">ESRGAN upscaling</text></g>
+<g class="n" style="animation-delay:2.23s"><circle cx="391" cy="600.0" r="3" fill="#f778ba"/><text x="400" y="604.5" font-size="13.5px" fill="#24292f">Data &amp; vision</text></g>
+<g class="n" style="animation-delay:2.83s"><rect x="600.0" y="588.0" width="59.5" height="24" rx="12" fill="#f778ba"/><text x="611.0" y="604.5" font-size="12.5px" fill="#ffffff" font-weight="bold">NumPy</text></g>
+<g class="n" style="animation-delay:2.91s"><rect x="667.5" y="588.0" width="67.0" height="24" rx="12" fill="#f778ba"/><text x="678.5" y="604.5" font-size="12.5px" fill="#ffffff" font-weight="bold">OpenCV</text></g>
+<g class="n" style="animation-delay:2.99s"><rect x="742.5" y="588.0" width="67.0" height="24" rx="12" fill="#f778ba"/><text x="753.5" y="604.5" font-size="12.5px" fill="#ffffff" font-weight="bold">ffmpeg</text></g>
+<g class="n" style="animation-delay:3.07s"><rect x="817.5" y="588.0" width="67.0" height="24" rx="12" fill="#f778ba"/><text x="828.5" y="604.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Pillow</text></g>
+<g class="n" style="animation-delay:2.33s"><circle cx="391" cy="631.0" r="3" fill="#f778ba"/><text x="400" y="635.5" font-size="13.5px" fill="#24292f">3D</text></g>
+<g class="n" style="animation-delay:2.93s"><rect x="600.0" y="619.0" width="142.0" height="24" rx="12" fill="#f778ba"/><text x="611.0" y="635.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Blender (Python)</text></g>
+<g class="n" style="animation-delay:3.01s"><rect x="750.0" y="619.0" width="82.0" height="24" rx="12" fill="#f778ba"/><text x="761.0" y="635.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Three.js</text></g>
+<g class="n" style="animation-delay:2.43s"><circle cx="391" cy="662.0" r="3" fill="#f778ba"/><text x="400" y="666.5" font-size="13.5px" fill="#24292f">Design</text></g>
+<g class="n" style="animation-delay:3.03s"><rect x="600.0" y="650.0" width="59.5" height="24" rx="12" fill="#f778ba"/><text x="611.0" y="666.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Unity</text></g>
+<g class="n" style="animation-delay:3.11s"><rect x="667.5" y="650.0" width="89.5" height="24" rx="12" fill="#f778ba"/><text x="678.5" y="666.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Photoshop</text></g>
+<g class="n" style="animation-delay:3.19s"><rect x="765.0" y="650.0" width="104.5" height="24" rx="12" fill="#f778ba"/><text x="776.0" y="666.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Illustrator</text></g>
+<g class="n" style="animation-delay:1.45s"><circle cx="196" cy="778.8" r="4" fill="#39c5cf"/><text x="206" y="783.8" font-size="15px" font-weight="bold" fill="#39c5cf">Integrations</text></g>
+<g class="n" style="animation-delay:2.15s"><circle cx="391" cy="724.5" r="3" fill="#39c5cf"/><text x="400" y="729.0" font-size="13.5px" fill="#24292f">E-commerce</text></g>
+<g class="n" style="animation-delay:2.75s"><rect x="600.0" y="697.0" width="149.5" height="24" rx="12" fill="#39c5cf"/><text x="611.0" y="713.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Shopify Admin API</text></g>
+<g class="n" style="animation-delay:2.83s"><rect x="757.5" y="697.0" width="74.5" height="24" rx="12" fill="#39c5cf"/><text x="768.5" y="713.5" font-size="12.5px" fill="#ffffff" font-weight="bold">GraphQL</text></g>
+<g class="n" style="animation-delay:2.91s"><rect x="840.0" y="697.0" width="134.5" height="24" rx="12" fill="#39c5cf"/><text x="851.0" y="713.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Webhooks (HMAC)</text></g>
+<g class="n" style="animation-delay:2.75s"><rect x="600.0" y="728.0" width="149.5" height="24" rx="12" fill="#39c5cf"/><text x="611.0" y="744.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Pinterest catalog</text></g>
+<g class="n" style="animation-delay:2.25s"><circle cx="391" cy="771.0" r="3" fill="#39c5cf"/><text x="400" y="775.5" font-size="13.5px" fill="#24292f">Workspace APIs</text></g>
+<g class="n" style="animation-delay:2.85s"><rect x="600.0" y="759.0" width="119.5" height="24" rx="12" fill="#39c5cf"/><text x="611.0" y="775.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Google Sheets</text></g>
+<g class="n" style="animation-delay:2.93s"><rect x="727.5" y="759.0" width="134.5" height="24" rx="12" fill="#39c5cf"/><text x="738.5" y="775.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Google Calendar</text></g>
+<g class="n" style="animation-delay:3.01s"><rect x="870.0" y="759.0" width="59.5" height="24" rx="12" fill="#39c5cf"/><text x="881.0" y="775.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Slack</text></g>
+<g class="n" style="animation-delay:2.35s"><circle cx="391" cy="802.0" r="3" fill="#39c5cf"/><text x="400" y="806.5" font-size="13.5px" fill="#24292f">Sign-in (SSO)</text></g>
+<g class="n" style="animation-delay:2.95s"><rect x="600.0" y="790.0" width="157.0" height="24" rx="12" fill="#39c5cf"/><text x="611.0" y="806.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Microsoft Entra ID</text></g>
+<g class="n" style="animation-delay:2.45s"><circle cx="391" cy="833.0" r="3" fill="#39c5cf"/><text x="400" y="837.5" font-size="13.5px" fill="#24292f">Email</text></g>
+<g class="n" style="animation-delay:3.05s"><rect x="600.0" y="821.0" width="74.5" height="24" rx="12" fill="#39c5cf"/><text x="611.0" y="837.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Mailgun</text></g>
+<g class="n" style="animation-delay:3.13s"><rect x="682.5" y="821.0" width="172.0" height="24" rx="12" fill="#39c5cf"/><text x="693.5" y="837.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Microsoft Graph mail</text></g>
+<g class="n" style="animation-delay:1.57s"><circle cx="196" cy="942.0" r="4" fill="#ff7b72"/><text x="206" y="947.0" font-size="15px" font-weight="bold" fill="#ff7b72">DevOps &amp; Cloud</text></g>
+<g class="n" style="animation-delay:2.27s"><circle cx="391" cy="880.0" r="3" fill="#ff7b72"/><text x="400" y="884.5" font-size="13.5px" fill="#24292f">Containers</text></g>
+<g class="n" style="animation-delay:2.87s"><rect x="600.0" y="868.0" width="67.0" height="24" rx="12" fill="#ff7b72"/><text x="611.0" y="884.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Docker</text></g>
+<g class="n" style="animation-delay:2.95s"><rect x="675.0" y="868.0" width="127.0" height="24" rx="12" fill="#ff7b72"/><text x="686.0" y="884.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Docker Compose</text></g>
+<g class="n" style="animation-delay:3.03s"><rect x="810.0" y="868.0" width="59.5" height="24" rx="12" fill="#ff7b72"/><text x="821.0" y="884.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Nginx</text></g>
+<g class="n" style="animation-delay:2.37s"><circle cx="391" cy="911.0" r="3" fill="#ff7b72"/><text x="400" y="915.5" font-size="13.5px" fill="#24292f">Cloud hosting</text></g>
+<g class="n" style="animation-delay:2.97s"><rect x="600.0" y="899.0" width="67.0" height="24" rx="12" fill="#ff7b72"/><text x="611.0" y="915.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Render</text></g>
+<g class="n" style="animation-delay:3.05s"><rect x="675.0" y="899.0" width="74.5" height="24" rx="12" fill="#ff7b72"/><text x="686.0" y="915.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Railway</text></g>
+<g class="n" style="animation-delay:3.13s"><rect x="757.5" y="899.0" width="112.0" height="24" rx="12" fill="#ff7b72"/><text x="768.5" y="915.5" font-size="12.5px" fill="#ffffff" font-weight="bold">GitHub Pages</text></g>
+<g class="n" style="animation-delay:3.21s"><rect x="877.5" y="899.0" width="82.0" height="24" rx="12" fill="#ff7b72"/><text x="888.5" y="915.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Firebase</text></g>
+<g class="n" style="animation-delay:2.47s"><circle cx="391" cy="942.0" r="3" fill="#ff7b72"/><text x="400" y="946.5" font-size="13.5px" fill="#24292f">Background jobs</text></g>
+<g class="n" style="animation-delay:3.07s"><rect x="600.0" y="930.0" width="67.0" height="24" rx="12" fill="#ff7b72"/><text x="611.0" y="946.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Celery</text></g>
+<g class="n" style="animation-delay:3.15s"><rect x="675.0" y="930.0" width="104.5" height="24" rx="12" fill="#ff7b72"/><text x="686.0" y="946.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Celery Beat</text></g>
+<g class="n" style="animation-delay:3.23s"><rect x="787.5" y="930.0" width="127.0" height="24" rx="12" fill="#ff7b72"/><text x="798.5" y="946.5" font-size="12.5px" fill="#ffffff" font-weight="bold">systemd timers</text></g>
+<g class="n" style="animation-delay:2.57s"><circle cx="391" cy="973.0" r="3" fill="#ff7b72"/><text x="400" y="977.5" font-size="13.5px" fill="#24292f">File storage</text></g>
+<g class="n" style="animation-delay:3.17s"><rect x="600.0" y="961.0" width="179.5" height="24" rx="12" fill="#ff7b72"/><text x="611.0" y="977.5" font-size="12.5px" fill="#ffffff" font-weight="bold">S3-compatible storage</text></g>
+<g class="n" style="animation-delay:2.67s"><circle cx="391" cy="1004.0" r="3" fill="#ff7b72"/><text x="400" y="1008.5" font-size="13.5px" fill="#24292f">Testing</text></g>
+<g class="n" style="animation-delay:3.27s"><rect x="600.0" y="992.0" width="59.5" height="24" rx="12" fill="#ff7b72"/><text x="611.0" y="1008.5" font-size="12.5px" fill="#ffffff" font-weight="bold">JUnit</text></g>
+<g class="n" style="animation-delay:3.35s"><rect x="667.5" y="992.0" width="82.0" height="24" rx="12" fill="#ff7b72"/><text x="678.5" y="1008.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Espresso</text></g>
+<g class="n" style="animation-delay:3.43s"><rect x="757.5" y="992.0" width="67.0" height="24" rx="12" fill="#ff7b72"/><text x="768.5" y="1008.5" font-size="12.5px" fill="#ffffff" font-weight="bold">XCTest</text></g>
+<g class="n" style="animation-delay:3.51s"><rect x="832.5" y="992.0" width="112.0" height="24" rx="12" fill="#ff7b72"/><text x="843.5" y="1008.5" font-size="12.5px" fill="#ffffff" font-weight="bold">Django tests</text></g>
+</svg>

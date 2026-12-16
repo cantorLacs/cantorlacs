@@ -1,0 +1,75 @@
+{
+  "login": "cantorLacs",
+  "prompt": "luis@cantor",
+  "github_since": "2022-12-18",
+  "info": [
+    [
+      "OS",
+      "Windows 11, Android, iOS"
+    ],
+    [
+      "Uptime",
+      "{uptime}"
+    ],
+    [
+      "Host",
+      "LaSalle College Montréal"
+    ],
+    [
+      "Kernel",
+      "Business Admin -> Software Dev"
+    ],
+    [
+      "IDE",
+      "Android Studio, Visual Studio, VS Code"
+    ],
+    null,
+    [
+      "Languages.Programming",
+      "Python, Kotlin, Java, C#, JS"
+    ],
+    [
+      "Languages.Also",
+      "TypeScript, Swift, PHP, SQL"
+    ],
+    [
+      "Languages.Real",
+      "Spanish, English"
+    ],
+    null,
+    [
+      "Built.Work",
+      "Django CRM/ERP, e-commerce APIs"
+    ],
+    [
+      "Built.AI",
+      "AI product-image pipeline"
+    ],
+    [
+      "Built.Space",
+      "3D asteroid tracker (NASA data)"
+    ],
+    [
+      "Built.Android",
+      "DNS ad-blocking VPN"
+    ],
+    [
+      "Built.Web",
+      ".NET 9 API + Svelte, in Docker"
+    ]
+  ],
+  "contact": [
+    [
+      "GitHub",
+      "github.com/cantorLacs"
+    ],
+    [
+      "LinkedIn",
+      ""
+    ],
+    [
+      "Email",
+      ""
+    ]
+  ]
+}

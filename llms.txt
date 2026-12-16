@@ -1,0 +1,28 @@
+# Luis Cantor (cantorLacs)
+
+> Software developer in Montréal, Canada. IT Programming graduate (LaSalle College Montréal) with a background in business administration. Builds Django back ends with e-commerce and AI integrations, Android apps in Kotlin, and data-visual web apps.
+
+## Profile
+- [AGENTS.md](https://github.com/cantorLacs/cantorlacs/blob/main/AGENTS.md): skills with links to evidence, projects, and guidance for agents
+- [GitHub](https://github.com/cantorLacs): all public repositories
+
+## Featured projects
+- [Asteroid Trajectory Viewer](https://github.com/cantorLacs/hackathon_2025_Montreal): 3D near-Earth asteroid orbits on NASA JPL data (Three.js, JavaScript). Live: https://cantorlacs.github.io/hackathon_2025_Montreal/
+- [AdBlock VPN for Android](https://github.com/cantorLacs/adblock-vpn-android): DNS ad blocking with a local VpnService and a Bloom filter (Kotlin)
+- [Task API + Svelte](https://github.com/cantorLacs/tt4-final-exam-simulation): .NET 9 API, EF Core, PostgreSQL, Svelte, Docker Compose, Nginx
+- [Rental management system](https://github.com/cantorLacs/WebFinalProject): ASP.NET Core Razor Pages, EF Core, SQL Server
+
+## Skills
+- Languages: Python, Kotlin, Java, C#, JavaScript, TypeScript, Swift, PHP, SQL
+- Frameworks: Django, Celery, ASP.NET Core, Entity Framework Core, Svelte, htmx, Three.js, Android SDK, UIKit
+- Databases: PostgreSQL, SQL Server, MySQL, SQLite (relational); Firebase Realtime Database (NoSQL)
+- Caching: Redis, in-memory LRU cache, SharedPreferences, Bloom filter
+- AI and media: OpenAI and Google Gemini APIs, ComfyUI image pipelines, NumPy, OpenCV, ffmpeg, Blender scripting
+- Integrations: Shopify Admin API (REST, GraphQL, webhooks), Google Sheets and Calendar, Slack, Microsoft Graph and Entra ID, Mailgun, Pinterest catalog
+- DevOps: Docker, Docker Compose, Nginx, Celery, Render, Railway, S3-compatible storage, GitHub Pages, GitHub Actions
+- Human languages: Spanish, English
+
+Professional work (Django, AI and integrations) is in private repositories, described in case studies:
+- [Legacy CRM re-platforming](https://github.com/cantorLacs/cantorlacs/blob/main/case-studies/legacy-crm-replatform.md)
+- [E-commerce back-end reliability](https://github.com/cantorLacs/cantorlacs/blob/main/case-studies/ecommerce-backend-reliability.md)
+- [Hybrid 3D + AI product images](https://github.com/cantorLacs/cantorlacs/blob/main/case-studies/ai-product-images.md)
